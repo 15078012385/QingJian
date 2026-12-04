@@ -1,6 +1,23 @@
-# 轻剪 · QingJian
+﻿# 轻剪 · QingJian
 
 轻剪是一个 Windows x64 本地视频剪辑工具。把一段 MKV 或 MP4 拖进窗口，在 V1 和 A1 上保留需要的画面和声音，再导出成片。界面使用 C++20 和 Win32，预览由 libVLC 解码，导出由 FFmpeg 完成。
+
+**[下载 Windows x64 便携版](https://github.com/15078012385/QingJian/releases/latest)**
+
+![轻剪主界面，预览画面下方分别是 V1 视频轨和 A1 音频轨](docs/screenshots/editor.png)
+
+<details>
+<summary>查看双轨剪辑与四分屏效果</summary>
+
+**双轨联动切割** · 在同一时间点切开视频和声音，选中片段分别高亮。
+
+![视频和音频各分成三段，对应片段同时选中](docs/screenshots/linked-cut.png)
+
+**田字四屏** · 将选中片段的画面同步复制到四格，时间线保持可编辑。
+
+![选中片段的四分屏预览](docs/screenshots/four-up.png)
+
+</details>
 
 ## 运行便携版
 
